@@ -7,7 +7,12 @@ authors = [
     { name = "94RajnetYadav", email = "raajtechno94@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langgraph>=1.2.24",
+    "langsmith>=0.16.2",
+]
 
 [project.scripts]
 agenticlanggraph = "agenticlanggraph:main"
