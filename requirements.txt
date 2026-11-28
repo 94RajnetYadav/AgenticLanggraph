@@ -1,3 +1,6 @@
 langgraph
 langchain
 langsmith
+Annotated
+python-dotenv
+langchain-groq
